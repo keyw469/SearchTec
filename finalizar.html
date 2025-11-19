@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Finalizar Compra - SearchTec</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+header {
+  width: 100%;
+  background: #ffe4ec;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  background: #ffd8e5;
+  border-radius: 25px;
+  padding: 10px 20px;
+  box-shadow: 2px 3px 5px #ccc;
+}
+.logo span {
+  font-weight: 700;
+  font-size: 20px;
+  margin-left: 10px;
+}
+.search-bar {
+  background: #ffeaf0;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  padding: 6px 15px;
+  width: 250px;
+}
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: none;
+  font-size: 14px;
+}
+
+.main {
+  width: 90%;
+  max-width: 1100px;
+  background: #fff;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+.titulo {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.card {
+  background: #ffd8e5;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 1px 3px 6px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.card label {
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.card input, .card select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  margin-bottom: 12px;
+  background: #ffeaf0;
+}
+
+.resumo {
+  background: #ffccda;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.botao-finalizar {
+  display: block;
+  background: #ffd8e5;
+  padding: 12px 20px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 1px 3px 5px #bbb;
+}
+.botao-finalizar:hover {
+  background: #ffc3d4;
+}
+
+/* FOOTER */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background: #ffe4ec;
+  padding: 12px;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}
+footer button {
+  background: #ffeaf0;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 25px;
+  font-weight: 500;
+  font-size: 14px;
+  box-shadow: inset 1px 2px 3px #ddd;
+  cursor: pointer;
+}
+footer button:hover {
+  background: #ffd8e5;
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="logo">SearchTec</div>
+  <a href="carrinho.html">
+  <button class="voltar">Voltar ao carrinho</button>
+  </a>
+</header>
+<div class="main">
+
+  <h1 class="titulo">Finalizar Compra</h1>
+
+  <div class="card">
+    <h2>Endereço de Entrega</h2>
+    
+    <label>Nome Completo</label>
+    <input type="text" placeholder="Seu nome completo">
+
+    <label>Endereço</label>
+    <input type="text" placeholder="Rua, número, bairro">
+
+    <label>Cidade</label>
+    <input type="text" placeholder="Cidade">
+
+    <label>CEP</label>
+    <input type="text" placeholder="00000-000">
+  </div>
+
+  <div class="card">
+    <h2>Pagamento</h2>
+
+    <label>Método de Pagamento</label>
+    <select>
+      <option>Cartão de Crédito</option>
+      <option>PIX</option>
+      <option>Boleto Bancário</option>
+    </select>
+
+    <label>Número do Cartão</label>
+    <input type="text" placeholder="0000 0000 0000 0000">
+
+    <label>Validade</label>
+    <input type="text" placeholder="MM/AA">
+
+    <label>CVV</label>
+    <input type="text" placeholder="000">
+  </div>
+
+  <div class="resumo">
+    Total a pagar: R$ 6.590,02
+  </div>
+
+  <button class="botao-finalizar">FINALIZAR PEDIDO</button>
+
+</div>
+
+<footer>
+  <button onclick="location.href='index.html'">Início</button>
+  <button onclick="location.href='alerta.html'">Alerta</button>
+  <button onclick="location.href='ofertas.html'">Ofertas</button>
+  <button onclick="location.href='carrinho.html'">Carrinho</button>
+  <button onclick="location.href='perfil.html'">Perfil</button>
+</footer>
+</body>
+</html>
